@@ -20,9 +20,6 @@ creates \_collections table in the DB with columns
 - Delete Rules
 - [[Integrate Models with dbx Tables#**Options**|Options]] => (view | base | auth) Options
 
-To check out how to load data into collection from request check out [[Integrate Models with dbx Tables#Loading Into Collection From Request|Loading Into Collection From Request]].
-
-
 ##### Options
 _view options_ basically act like views in databases, they might contain queries to fetch certain data.
 ```JSON
